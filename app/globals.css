@@ -48,6 +48,15 @@ body {
   max-width: 70ch;
 }
 
+.top .built-on {
+  margin-top: -14px;
+  font-size: 13px;
+}
+
+.top .built-on a {
+  color: var(--accent);
+}
+
 .grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 320px;
