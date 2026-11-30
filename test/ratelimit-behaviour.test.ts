@@ -47,7 +47,7 @@ describe("@upstash/ratelimit", () => {
   });
 
   // A request too big for what is left: is it refused without consuming?
-  // Observed with @upstash/ratelimit 2.2.1: the window algorithms count the
+  // Observed with @upstash/ratelimit 2.2.1 and 2.2.3: the window algorithms count the
   // refused units, so one oversized request empties the window; tokenBucket
   // refuses without consuming.
   for (const [name, limiter, leftAfter, smallAllowed] of [
